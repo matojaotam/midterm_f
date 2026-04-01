@@ -1,0 +1,10 @@
+[project]
+name = "assignment-gps-run"
+version = "0.1.0"
+description = "Analysis of GPS running data"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
